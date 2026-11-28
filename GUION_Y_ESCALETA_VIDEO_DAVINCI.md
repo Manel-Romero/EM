@@ -85,12 +85,12 @@ La presentación se distribuye de manera rigurosa y equitativa entre los tres in
 | **EH-15** | `[ESCENA HTML 15]` | 04:24 - 04:38 | `00:04:24:00 - 00:04:38:00` | 14 s | MR (Manuel en off) | V3, V4, A2, A3, A4 | BABA Act 2021: 100% de fabricación nacional en acero, hierro y materiales básicos. |
 | **EH-16** | `[ESCENA HTML 16]` | 04:38 - 04:52 | `00:04:38:00 - 00:04:52:00` | 14 s | MR (Manuel en off) | V3, V4, A2, A3, A4 | Plan México 2025: Endurecimiento al 65% de contenido local para frenar a Asia. |
 | **EH-17** | `[ESCENA HTML 17]` | 04:52 - 05:06 | `00:04:52:00 - 00:05:06:00` | 14 s | MR (Manuel en off) | V3, V4, A2, A3, A4 | Doble Incentivo en México: 65% de cuota nacional obligatoria más 15% de margen de precio. |
-| **EH-18** | `[ESCENA HTML 18]` | 05:06 - 05:19 | `00:05:06:00 - 00:05:19:00` | 13 s | MR (Manuel en off) | V3, V4, A2, A3, A4 | Recargo a Importaciones: Australia Occidental y el recargo del 20% a bienes foráneos. |
-| **EH-19** | `[ESCENA HTML 19]` | 05:19 - 05:34 | `00:05:19:00 - 00:05:34:00` | 15 s | MR (Manuel en off) | V3, V4, A2, A3, A4 | El Debate en la Unión Europea: Tensión entre el enfoque Draghi/Francia y Finlandia/Nórdicos. |
+| **EH-18** | `[ESCENA HTML 18]` | 05:06 - 05:19 | `00:05:06:00 - 00:05:19:00` | 13 s | MR (Manuel en off) | V3, V4, A2, A3, A4 | Directiva UE 2014/25: Excepción del Artículo 85 en sectores especiales (>50%). |
+| **EH-19** | `[ESCENA HTML 19]` | 05:19 - 05:34 | `00:05:19:00 - 00:05:34:00` | 15 s | MR (Manuel en off) | V3, V4, A2, A3, A4 | Preferencias de Precio y Reservas: Ontario BOBI, Compre Argentino y PYMEs en EE.UU. |
 | **TC-04** | `[TOMA CÁMARA JORGE 1]` | 05:34 - 05:59 | `00:05:34:00 - 00:05:59:00` | 25 s | JC (Jorge a cámara) | V1, V4, A1, A4 | Transición al Bloque 2: Distorsión de Subsidios Estatales y Barreras Encubiertas. |
 | **EH-20** | `[ESCENA HTML 20]` | 05:59 - 06:13 | `00:05:59:00 - 00:06:13:00` | 14 s | JC (Jorge en off) | V3, V4, A2, A3, A4 | Subsidios Estatales en China: $231.000 millones inyectados al sector automotriz. |
-| **EH-21** | `[ESCENA HTML 21]` | 06:13 - 06:27 | `00:06:13:00 - 00:06:27:00` | 14 s | JC (Jorge en off) | V3, V4, A2, A3, A4 | El Gigante Ferroviario CRRC: Más de $1.000 millones anuales en ayudas directas. |
-| **EH-22** | `[ESCENA HTML 22]` | 06:27 - 06:41 | `00:06:27:00 - 00:06:41:00` | 14 s | JC (Jorge en off) | V3, V4, A2, A3, A4 | Precios Predatorios en Europa: Bajas temerarias del -25% frente a Alstom y Siemens. |
+| **EH-21** | `[ESCENA HTML 21]` | 06:13 - 06:27 | `00:06:27:00 - 00:06:27:00` | 14 s | JC (Jorge en off) | V3, V4, A2, A3, A4 | El Gigante Ferroviario CRRC: Más de $1.000 millones anuales en ayudas directas. |
+| **EH-22** | `[ESCENA HTML 22]` | 06:27 - 06:41 | `00:06:27:00 - 00:06:41:00` | 14 s | JC (Jorge en off) | V3, V4, A2, A3, A4 | Precios Predatorios en Europa: El caso CRRC en Rumanía (-25% frente a Alstom/Siemens). |
 | **EH-23** | `[ESCENA HTML 23]` | 06:41 - 06:55 | `00:06:41:00 - 00:06:55:00` | 14 s | JC (Jorge en off) | V3, V4, A2, A3, A4 | El Mito Ecológico: Por qué comprar local no reduce necesariamente la huella ambiental. |
 | **EH-24** | `[ESCENA HTML 24]` | 06:55 - 07:10 | `00:06:55:00 - 00:07:10:00` | 15 s | JC (Jorge en off) | V3, V4, A2, A3, A4 | La Paradoja de Emisiones: Invernadero calefactado local vs importación marítima eficiente. |
 | **EH-25** | `[ESCENA HTML 25]` | 07:10 - 07:24 | `00:07:10:00 - 00:07:24:00` | 14 s | JC (Jorge en off) | V3, V4, A2, A3, A4 | Fármacos Esenciales Críticos: 299 medicamentos bajo alerta máxima de la EMA. |
@@ -105,20 +105,20 @@ La presentación se distribuye de manera rigurosa y equitativa entre los tres in
 | **EH-33** | `[ESCENA HTML 33]` | 09:28 - 09:42 | `00:09:28:00 - 00:09:42:00` | 14 s | JC (Jorge en off) | V3, V4, A2, A3, A4 | Destrucción del PIB Global: Contracción permanente del -5% en la renta mundial per cápita. |
 | **EH-34** | `[ESCENA HTML 34]` | 09:42 - 09:56 | `00:09:42:00 - 00:09:56:00` | 14 s | JC (Jorge en off) | V3, V4, A2, A3, A4 | Pérdida Asimétrica de PIB: El severo coste en economías abiertas (Canadá -13,1%, UK -12,2%). |
 | **EH-35** | `[ESCENA HTML 35]` | 09:56 - 10:11 | `00:09:56:00 - 00:10:11:00` | 15 s | JC (Jorge en off) | V3, V4, A2, A3, A4 | La Falacia de la Resiliencia: La autarquía amplifica la vulnerabilidad ante shocks locales. |
-| **TC-06** | `[TOMA CÁMARA ALEKSANDR 1]` | 10:11 - 10:36 | `00:10:11:00 - 00:10:36:00` | 25 s | AG (Aleksandr a cámara) | V1, V4, A1, A4 | Transición al Bloque 3: Friend-Shoring, la Trampa Burocrática y la Asimetría Multilateral. |
+| **TC-06** | `[TOMA CÁMARA ALEKSANDR 1]` | 10:11 - 10:36 | `00:10:11:00 - 00:10:36:00` | 25 s | AG (Aleksandr a cámara) | V1, V4, A1, A4 | Transición al Bloque 3: Friend-Shoring, Trampa Burocrática (AER) y Asimetría Multilateral. |
 | **EH-36** | `[ESCENA HTML 36]` | 10:36 - 10:50 | `00:10:36:00 - 00:10:50:00` | 14 s | AG (Aleksandr en off) | V3, V4, A2, A3, A4 | El Coste del Friend-Shoring: Fragmentación en bloques geopolíticos y pérdida de eficiencia. |
-| **EH-37** | `[ESCENA HTML 37]` | 10:50 - 11:05 | `00:10:50:00 - 00:11:05:00` | 15 s | AG (Aleksandr en off) | V3, V4, A2, A3, A4 | La Trampa Burocrática: Bosio, Djankov, Glaeser y Shleifer (AER 2022) y la capacidad estatal. |
-| **EH-38** | `[ESCENA HTML 38]` | 11:05 - 11:19 | `00:11:05:00 - 00:11:19:00` | 14 s | AG (Aleksandr en off) | V3, V4, A2, A3, A4 | Evidencia Empírica Global: Muestra cuantitativa de 187 países evaluados en AER. |
-| **EH-39** | `[ESCENA HTML 39]` | 11:19 - 11:33 | `00:11:19:00 - 00:11:33:00` | 14 s | AG (Aleksandr en off) | V3, V4, A2, A3, A4 | El Límite del GPA de la OMC: El club cerrado de 48 economías firmantes vs el resto del mundo. |
+| **EH-37** | `[ESCENA HTML 37]` | 10:50 - 11:05 | `00:10:50:00 - 00:11:05:00` | 15 s | AG (Aleksandr en off) | V3, V4, A2, A3, A4 | Teoría del Comercio: Ricardo, Heckscher-Ohlin y sobrecoste proteccionista (+15% a +30%). |
+| **EH-38** | `[ESCENA HTML 38]` | 11:05 - 11:19 | `00:11:05:00 - 00:11:19:00` | 14 s | AG (Aleksandr en off) | V3, V4, A2, A3, A4 | Primer Caso IPI: Reglamento de Ejecución UE 2025/1197 (Veto sanitario a China). |
+| **EH-39** | `[ESCENA HTML 39]` | 11:19 - 11:33 | `00:11:19:00 - 00:11:33:00` | 14 s | AG (Aleksandr en off) | V3, V4, A2, A3, A4 | El Límite del GPA de la OMC: El club plurilateral de 22 partes (49 miembros) vs el resto del mundo. |
 | **EH-40** | `[ESCENA HTML 40]` | 11:33 - 11:47 | `00:11:33:00 - 00:11:47:00` | 14 s | AG (Aleksandr en off) | V3, V4, A2, A3, A4 | Los Grandes Emergentes: Por qué China, India y Brasil no ratifican el GPA. |
 | **TC-07** | `[TOMA CÁMARA ALEKSANDR 2]` | 11:47 - 12:09 | `00:11:47:00 - 00:12:09:00` | 22 s | AG (Aleksandr a cámara) | V1, V4, A1, A4 | La Respuesta Geopolítica Europea: Del Instrumento IPI a la Jurisprudencia Kolin. |
 | **EH-41** | `[ESCENA HTML 41]` | 12:09 - 12:23 | `00:12:09:00 - 00:12:23:00` | 14 s | AG (Aleksandr en off) | V3, V4, A2, A3, A4 | El Instrumento IPI Europeo: Reglamento UE 2022/1031 de reciprocidad obligatoria. |
 | **EH-42** | `[ESCENA HTML 42]` | 12:23 - 12:37 | `00:12:23:00 - 00:12:37:00` | 14 s | AG (Aleksandr en off) | V3, V4, A2, A3, A4 | Sanciones del Instrumento IPI: Penalización del 50% en puntuación o exclusión automática. |
-| **EH-43** | `[ESCENA HTML 43]` | 12:37 - 12:52 | `00:12:37:00 - 00:12:52:00` | 15 s | AG (Aleksandr en off) | V3, V4, A2, A3, A4 | Sentencia Kolin del TJUE: C-652/22 y la pérdida de tutela judicial para países sin tratado. |
+| **EH-43** | `[ESCENA HTML 43]` | 12:37 - 12:52 | `00:12:37:00 - 00:12:52:00` | 15 s | AG (Aleksandr en off) | V3, V4, A2, A3, A4 | Sentencia Kolin del TJUE: C-652/22 (22 oct 2024) y pérdida de tutela judicial para países sin tratado. |
 | **EH-44** | `[ESCENA HTML 44]` | 12:52 - 13:06 | `00:12:52:00 - 00:13:06:00` | 14 s | AG (Aleksandr en off) | V3, V4, A2, A3, A4 | El Nuevo Mapa Legal de Licitación: Socios cubiertos por GPA vs Terceros países desprotegidos. |
 | **EH-45** | `[ESCENA HTML 45]` | 13:06 - 13:20 | `00:13:06:00 - 00:13:20:00` | 14 s | AG (Aleksandr en off) | V3, V4, A2, A3, A4 | El Déficit de Evaluación: Solo el 23% evalúa impacto económico ex-post y el 10% impacto ambiental. |
 | **EH-46** | `[ESCENA HTML 46]` | 13:20 - 13:34 | `00:13:20:00 - 00:13:34:00` | 14 s | AG (Aleksandr en off) | V3, V4, A2, A3, A4 | Auditoría del Gasto en la OCDE: Ausencia de metodologías para auditar el sobrecoste público. |
-| **EH-47** | `[ESCENA HTML 47]` | 13:34 - 13:48 | `00:13:34:00 - 00:13:48:00` | 14 s | AG (Aleksandr en off) | V3, V4, A2, A3, A4 | Digitalización e-Procurement: Implantación masiva de plataformas únicas (96% de la OCDE). |
+| **EH-47** | `[ESCENA HTML 47]` | 13:34 - 13:48 | `00:13:34:00 - 00:13:48:00` | 14 s | AG (Aleksandr en off) | V3, V4, A2, A3, A4 | Digitalización e-Procurement: Implantación masiva de plataformas únicas (98% de la OCDE). |
 | **EH-48** | `[ESCENA HTML 48]` | 13:48 - 14:02 | `00:13:48:00 - 00:14:02:00` | 14 s | MR (Manuel en off) | V3, V4, A2, A3, A4 | El Efecto Democratizador: Plataformas digitales, concurrencia de PYMEs y reducción de colusión. |
 | **EH-49** | `[ESCENA HTML 49]` | 14:02 - 14:16 | `00:14:02:00 - 00:14:16:00` | 14 s | JC (Jorge en off) | V3, V4, A2, A3, A4 | El Gran Dilema Global: La encrucijada estratégica documentada por la OCDE. |
 | **EH-50** | `[ESCENA HTML 50]` | 14:16 - 14:30 | `00:14:16:00 - 00:14:30:00` | 14 s | AG (Aleksandr en off) | V3, V4, A2, A3, A4 | Síntesis Final y Créditos Académicos: Presentación oficial del Grupo 14 para la UPV. |
@@ -415,30 +415,52 @@ La presentación se distribuye de manera rigurosa y equitativa entre los tres in
 ---
 
 ### [EH-18] - ESCENA HTML 18: Directiva UE 2014/25: Excepción del Artículo 85
-* **Posición en Timeline:**  (Duración: 13 segundos | Frames: 18.360 a 19.140).
-* **Timecode DaVinci (60 fps):** .
+* **Posición en Timeline:** `05:06 - 05:19` (Duración: 13 segundos | Frames: 18.360 a 19.140).
+* **Timecode DaVinci (60 fps):** `00:05:06:00 - 00:05:19:00`.
 * **Tipo de Elemento:** B-roll dinámico HTML con cláusula legal de excepción del 50%.
 * **Pistas DaVinci Activas:** V3 (B-roll HTML), A2 (Voz en off de Manuel), A3 (SFX 'legal gavel' sutil), A4 (BGM a -24 dBFS).
 * **Elementos Visuales:** Escudo institucional de la UE y distintivo del Artículo 85 de la Directiva 2014/25/UE: *"Posibilidad de rechazar ofertas en sectores especiales (agua, energía, transportes) cuando más del 50% de los bienes procedan de países sin reciprocidad con la UE"*.
 * **Animación en HTML:** La tarjeta legal entra con fundido limpio desde fondo blanco puro, el porcentaje del 50% resalta con tono terracota dinámico.
 * **Música y Audio:** La locución de Manuel desgrana la protección estratégica europea en servicios esenciales.
-* **Transición de Salida:** Espera de 1 segundo en fondo blanco puro antes de enlazar con la escena 19.
+* **Transiciones:** Cross Dissolve (14 frames) de entrada y salida hacia `EH-19`.
 
 #### Guión de Locución en Off (Manuel Romero Álvarez):
 > *"En la Unión Europea, aunque no existe un 'Buy European' formal, la Directiva 2014/25 permite en su artículo 85 rechazar ofertas en sectores de agua, energía y transporte cuando más del cincuenta por ciento de los productos provengan de países sin acuerdos de reciprocidad comercial con el mercado comunitario."*
 
+---
+
 ### [EH-19] - ESCENA HTML 19: Preferencias de Precio Local: Ontario BOBI y Compre Argentino
-* **Posición en Timeline:**  (Duración: 15 segundos | Frames: 19.140 a 20.040).
-* **Timecode DaVinci (60 fps):** .
+* **Posición en Timeline:** `05:19 - 05:34` (Duración: 15 segundos | Frames: 19.140 a 20.040).
+* **Timecode DaVinci (60 fps):** `00:05:19:00 - 00:05:34:00`.
 * **Tipo de Elemento:** B-roll dinámico HTML con barras comparativas de márgenes de precio local.
 * **Pistas DaVinci Activas:** V3 (B-roll HTML), A2 (Voz en off de Manuel), A3 (SFX de balanceo y clic), A4 (BGM a -24 dBFS).
 * **Elementos Visuales:** Comparativa de bonificaciones de precio en licitaciones: Ontario BOBI Act en Canadá (+10%), Ley Compre Argentino 27.437 (8% general y 15% para PYMEs), y reserva federal estadounidense de 10.000$ a 250.000$.
 * **Animación en HTML:** Gráfica de barras de preferencias de precio creciendo suavemente en pantalla sobre fondo blanco puro.
 * **Música y Audio:** Cierre del primer bloque de medidas proteccionistas directas.
-* **Transición de Salida:** Mantenimiento de fondo blanco limpio de 1 segundo para enlazar con la presentación de Jorge Cañete.
+* **Transiciones:** Cross Dissolve (14 frames) de entrada y corte directo hacia `TC-04` en `05:34`.
 
 #### Guión de Locución en Off (Manuel Romero Álvarez):
 > *"Otros países aplican ventajas directas en precio: Canadá bonifica con un diez por ciento a proveedores locales en Ontario bajo la ley BOBI; Argentina concede entre un ocho y un quince por ciento de margen bajo la Ley Compre Argentino; y Estados Unidos reserva en exclusiva a pequeñas empresas los contratos federales de hasta doscientos cincuenta mil dólares."*
+
+---
+
+### [TC-04] - TOMA CÁMARA JORGE 1: Transición al Bloque 2: Distorsión de Subsidios Estatales y Barreras Encubiertas
+* **Posición en Timeline:** `05:34 - 05:59` (Duración: 25 segundos | Frames: 20.040 a 21.540).
+* **Timecode DaVinci (60 fps):** `00:05:34:00 - 00:05:59:00`.
+* **Tipo de Plano:** Plano medio (busto) de Jorge Cañete Morató, mirada directa a cámara, tono reflexivo y analítico, fondo neutro con iluminación institucional.
+* **Pistas DaVinci Activas:**
+  * **V1:** Toma a cámara de Jorge Cañete Morató.
+  * **V4:** Lower Third animado en `05:36` (*"Jorge Cañete Morató • Subsidios Distorsionantes y Barreras Regulatorias"*).
+  * **A1:** Micrófono de solapa (A1 activo a -6 dBFS).
+  * **A4:** BGM ducked en Fairlight a -24 dBFS.
+* **Transiciones:** Corte directo desde `EH-19`. Corte directo hacia `EH-20` en `05:59`.
+
+#### Guión Textual Íntegro (Jorge Cañete Morató):
+> *"Gracias, Manuel. Como acabamos de comprobar, las medidas directas suponen un freno ostensible al comercio internacional. Pero el informe de la OCDE advierte de una distorsión aún más profunda: los subsidios estatales masivos concedidos por economías ajenas al orden multilateral, y las barreras encubiertas bajo ropajes ecológicos o sanitarios.*  
+> 
+> *A continuación, analizaremos cómo las ayudas multimillonarias de potencias como China alteran las licitaciones públicas en Europa, y por qué el mito de comprar 'en proximidad' desafía la lógica económica de las Cadenas Globales de Valor."*
+
+---
 
 ### [EH-20] - ESCENA HTML 20: Subsidios Estatales en China: $231.000 Millones en Automoción
 * **Posición en Timeline:** `05:59 - 06:13` (Duración: 14 segundos | Frames: 21.540 a 22.380).
@@ -459,7 +481,7 @@ La presentación se distribuye de manera rigurosa y equitativa entre los tres in
 * **Tipo de Elemento:** B-roll dinámico HTML con gráfico de tren de alta velocidad y flujo financiero.
 * **Pistas DaVinci Activas:** V3 (B-roll HTML), A2 (Voz en off de Jorge), A3 (SFX de silbato/tren digital sutil), A4 (BGM a -24 dBFS).
 * **Elementos Visuales:** Silueta de tren de alta velocidad con indicador superior: `>$1.000 Millones / año` en transferencias presupuestarias del Estado a CRRC (China Railway Rolling Stock Corporation).
-* **Transiciones:** Cross Dissolve (14 frames) de entrada y salida.
+* **Transiciones:** Cross Dissolve (14 frames) de entrada y salida hacia `EH-22`.
 
 #### Guión de Locución en Off (Jorge Cañete Morató):
 > *"En el sector del transporte masivo, la corporación estatal de ferrocarriles CRRC absorbe anualmente más de mil millones de dólares en subsidios gubernamentales, permitiéndole licitar en el extranjero con márgenes inasumibles para la industria privada occidental."*
@@ -467,14 +489,14 @@ La presentación se distribuye de manera rigurosa y equitativa entre los tres in
 ---
 
 ### [EH-22] - ESCENA HTML 22: Distorsión de Precios: El Caso CRRC en Rumanía (2019)
-* **Posición en Timeline:**  (Duración: 14 segundos | Frames: 23.220 a 24.060).
-* **Timecode DaVinci (60 fps):** .
+* **Posición en Timeline:** `06:27 - 06:41` (Duración: 14 segundos | Frames: 23.220 a 24.060).
+* **Timecode DaVinci (60 fps):** `00:06:27:00 - 00:06:41:00`.
 * **Tipo de Elemento:** B-roll dinámico HTML con desglose del concurso ferroviario de Rumanía.
 * **Pistas DaVinci Activas:** V3 (B-roll HTML), A2 (Voz en off de Jorge), A3 (SFX metálico de alerta), A4 (BGM a -24 dBFS).
 * **Elementos Visuales:** Gráfico del contrato de 957 millones de euros para 80 trenes regionales en Rumanía: precio ponderaba el 80% en los pliegos; la oferta de CRRC resultó un -25% más baja que Alstom y Siemens debido al respaldo estatal masivo de Pekín.
 * **Animación en HTML:** Comparativa de barras con descenso del 25% en la oferta subvencionada frente a los fabricantes europeos.
 * **Música y Audio:** Tono analítico y riguroso de Jorge Cañete.
-* **Transición de Salida:** Pausa limpia de 1 segundo en blanco antes del siguiente bloque.
+* **Transiciones:** Cross Dissolve (14 frames) de entrada y salida hacia `EH-23`.
 
 #### Guión de Locución en Off (Jorge Cañete Morató):
 > *"Un caso emblemático documentado por la OCDE ocurrió en Rumanía en 2019: en una licitación de novecientos cincuenta y siete millones de euros para ochenta trenes donde el precio pesaba un ochenta por ciento, CRRC presentó una oferta un veinticinco por ciento más barata que Siemens o Alstom gracias al respaldo estatal de Pekín, distorsionando por completo la competencia."*
@@ -678,7 +700,7 @@ La presentación se distribuye de manera rigurosa y equitativa entre los tres in
 #### Guión Textual Íntegro (Aleksandr Globa):
 > *"Muchas gracias, Jorge. Frente a la evidencia de los costes del proteccionismo cerrado, las cancillerías occidentales proponen como alternativa el 'friend-shoring': restringir las compras públicas exclusivamente a países aliados.*  
 > 
-> *Sin embargo, la literatura económica y los datos del FMI y la OCDE advierten de que la fragmentación del planeta en bloques geopolíticos no elimina los sobrecostes. Y lo que es más grave: genera una trampa burocrática institucional de la que muy pocos Estados consiguen salir airosos."*
+> *Sin embargo, la literatura económica y los datos del FMI y la OCDE advierten de que la fragmentación del planeta en bloques geopolíticos no elimina los sobrecostes. Y lo que es más grave: como demuestran Bosio, Djankov, Glaeser y Shleifer en la American Economic Review, añadir discrecionalidad y complejidad regulatoria en países con menor capacidad institucional genera una trampa burocrática que multiplica el riesgo de corrupción y captura de rentas."*
 
 ---
 
@@ -687,49 +709,53 @@ La presentación se distribuye de manera rigurosa y equitativa entre los tres in
 * **Timecode DaVinci (60 fps):** `00:10:36:00 - 00:10:50:00`.
 * **Tipo de Elemento:** B-roll dinámico HTML con mapa mundial fracturado en dos bloques comerciales.
 * **Pistas DaVinci Activas:** V3 (B-roll HTML), A2 (Voz en off de Aleksandr), A3 (SFX de fractura geoeconómica / sismo sintético), A4 (BGM a -24 dBFS).
-* **Elementos Visuales:** Planisferio dividido en dos esferas geoeconómicas con etiqueta métrica del FMI / Javorcik et al.: *"-4,6% a -5,0% Pérdida Adicional de PIB Mundial debida a la fragmentación del comercio en bloques geopolíticos cerrados"*.
+* **Elementos Visuales:** Planisferio dividido en dos esferas geoeconómicas con etiqueta métrica del FMI / Javorcik et al.: *"-0,6% a -4,6% Pérdida Adicional de PIB Mundial debida a la fragmentación del comercio en bloques geopolíticos cerrados"*.
 * **Transiciones:** Corte directo desde `TC-06`. Cross Dissolve (14 frames) hacia `EH-37`.
 
 #### Guión de Locución en Off (Aleksandr Globa):
-> *"El friend-shoring divide el comercio mundial en trincheras ideológicas. Estudios de Javorcik y economistas del Fondo Monetario Internacional estiman que fragmentar la contratación en bloques cerrados reduce el PIB global en hasta un cinco por ciento adicional por pura ineficiencia productiva."*
+> *"El friend-shoring divide el comercio mundial en trincheras ideológicas. Estudios de Javorcik y economistas del Banco Europeo para la Reconstrucción y el FMI estiman que fragmentar la contratación en bloques cerrados reduce el PIB global entre un cero coma seis y un cuatro coma seis por ciento adicional por pura ineficiencia productiva."*
 
 ---
 
 ### [EH-37] - ESCENA HTML 37: Teoría del Comercio Internacional: Sobrecoste del Proteccionismo
-* **Posición en Timeline:**  (Duración: 15 segundos | Frames: 39.000 a 39.900).
-* **Timecode DaVinci (60 fps):** .
+* **Posición en Timeline:** `10:50 - 11:05` (Duración: 15 segundos | Frames: 39.000 a 39.900).
+* **Timecode DaVinci (60 fps):** `00:10:50:00 - 00:11:05:00`.
 * **Tipo de Elemento:** B-roll dinámico HTML con los fundamentos teóricos del comercio y sobrecoste fiscal.
 * **Pistas DaVinci Activas:** V3 (B-roll HTML), A2 (Voz en off de Aleksandr), A3 (SFX 'chart tick'), A4 (BGM a -24 dBFS).
 * **Elementos Visuales:** Pilares teóricos de David Ricardo (Ventaja Comparativa), Teorema Heckscher-Ohlin y Modelo Gravitacional, enfrentados a la estimación empírica de Deltas y Evenett: sobrecoste del +15% al +30% por marginar la competencia foránea.
 * **Animación en HTML:** Diagrama conceptual animado con tipografía Archivo y cifras numéricas en JetBrains Mono.
 * **Música y Audio:** Aleksandr Globa argumenta con la literatura económica fundamental de la asignatura.
-* **Transición de Salida:** Pausa de 1 segundo en fondo blanco puro antes de la escena 38.
+* **Transiciones:** Cross Dissolve (14 frames) hacia `EH-38`.
 
 #### Guión de Locución en Off (Aleksandr Globa):
-> *"La teoría del comercio internacional —desde David Ricardo y Heckscher-Ohlin hasta los modelos gravitacionales— demuestra que restringir el acceso a compras públicas destruye bienestar. Autores como Evenett cifran entre un quince y un treinta por ciento el sobrecoste fiscal que asume el contribuyente al forzar la contratación de oferentes locales menos eficientes."*
+> *"La teoría del comercio internacional —desde David Ricardo y Heckscher-Ohlin hasta los modelos gravitacionales— demuestra que restringir el acceso a compras públicas destruye bienestar. Autores como Deltas y Evenett cifran entre un quince y un treinta por ciento el sobrecoste fiscal que asume el contribuyente al forzar la contratación de oferentes locales menos eficientes."*
+
+---
 
 ### [EH-38] - ESCENA HTML 38: Primer Caso IPI: Reglamento de Ejecución UE 2025/1197
-* **Posición en Timeline:**  (Duración: 14 segundos | Frames: 39.900 a 40.740).
-* **Timecode DaVinci (60 fps):** .
+* **Posición en Timeline:** `11:05 - 11:19` (Duración: 14 segundos | Frames: 39.900 a 40.740).
+* **Timecode DaVinci (60 fps):** `00:11:05:00 - 00:11:19:00`.
 * **Tipo de Elemento:** B-roll dinámico HTML con el sello del Reglamento sancionador IPI en dispositivos médicos.
 * **Pistas DaVinci Activas:** V3 (B-roll HTML), A2 (Voz en off de Aleksandr), A3 (SFX 'stamp' institucional), A4 (BGM a -24 dBFS).
 * **Elementos Visuales:** Documento oficial de la Comisión Europea: Reglamento de Ejecución (UE) 2025/1197 (junio de 2025). Exclusión de operadores chinos en contratos hospitalarios superiores a 5 millones de euros tras constatar discriminación en el 87% de licitaciones sanitarias chinas.
 * **Animación en HTML:** Aparición del sello de veto del IPI con tipografía Archivo y porcentajes en JetBrains Mono sobre fondo blanco limpio.
 * **Música y Audio:** Aleksandr destaca la primera aplicación sancionadora en la historia del comercio de la UE.
-* **Transición de Salida:** Transición limpia con 1 segundo de fondo blanco puro.
+* **Transiciones:** Cross Dissolve (14 frames) hacia `EH-39`.
 
 #### Guión de Locución en Off (Aleksandr Globa):
 > *"La Unión Europea activó por primera vez su Instrumento de Contratación Internacional mediante el Reglamento de Ejecución 2025/1197. Tras constatar que el ochenta y siete por ciento de las licitaciones en China discriminaban a fabricantes europeos de dispositivos médicos, Bruselas vetó a las empresas chinas en contratos hospitalarios superiores a cinco millones de euros."*
 
+---
+
 ### [EH-39] - ESCENA HTML 39: El Límite del GPA de la OMC: 22 Partes y 49 Miembros
-* **Posición en Timeline:**  (Duración: 14 segundos | Frames: 40.740 a 41.580).
-* **Timecode DaVinci (60 fps):** .
+* **Posición en Timeline:** `11:19 - 11:33` (Duración: 14 segundos | Frames: 40.740 a 41.580).
+* **Timecode DaVinci (60 fps):** `00:11:19:00 - 00:11:33:00`.
 * **Tipo de Elemento:** B-roll dinámico HTML con gráfica de cobertura multilateral en la OMC.
 * **Pistas DaVinci Activas:** V3 (B-roll HTML), A2 (Voz en off de Aleksandr), A3 (SFX 'radar ping'), A4 (BGM a -24 dBFS).
 * **Elementos Visuales:** Diagrama circular de miembros de la OMC: 22 partes cubren formalmente a 49 miembros (la UE y sus 27 Estados como una sola parte), frente a tres cuartas partes de la OMC que no son signatarios, abriendo un mercado de 1,7 billones de USD anuales.
 * **Animación en HTML:** Gráfico de anillo interactivo con proporción de miembros firmantes vs países fuera del GPA.
 * **Música y Audio:** Aleksandr expone los límites del multilateralismo en compras públicas.
-* **Transición de Salida:** 1 segundo de retención sobre fondo blanco antes de la escena 40.
+* **Transiciones:** Cross Dissolve (14 frames) hacia `EH-40`.
 
 #### Guión de Locución en Off (Aleksandr Globa):
 > *"El Acuerdo sobre Contratación Pública de la OMC es un pacto plurilateral que solo cuenta con veintidós partes contratantes, representando a cuarenta y nueve miembros de la OMC. Aunque abre un mercado anual de uno coma siete billones de dólares, casi tres cuartas partes de los países de la OMC permanecen voluntariamente fuera de sus compromisos."*
@@ -796,11 +822,11 @@ La presentación se distribuye de manera rigurosa y equitativa entre los tres in
 * **Timecode DaVinci (60 fps):** `00:12:37:00 - 00:12:52:00`.
 * **Tipo de Elemento:** B-roll dinámico HTML con balanza de la justicia europea y número de sentencia.
 * **Pistas DaVinci Activas:** V3 (B-roll HTML), A2 (Voz en off de Aleksandr), A3 (SFX 'gavel-strike' solemne), A4 (BGM a -24 dBFS).
-* **Elementos Visuales:** Frontispicio del Tribunal de Justicia de la Unión Europea con rotulación en letras doradas: *"Sentencia de la Gran Sala del TJUE de febrero de 2024: Asunto C-652/22 (Kolin Inşaat Turizm v. Državna komisija)"*. Fallo vinculante: *"Los operadores económicos de terceros países sin acuerdo internacional de compras con la UE no disfrutan de Trato Nacional ni legitimación procesal activa ante los tribunales europeos"*.
-* **Transiciones:** Cross Dissolve (14 frames) de entrada y salida.
+* **Elementos Visuales:** Frontispicio del Tribunal de Justicia de la Unión Europea con rotulación en letras doradas: *"Sentencia de la Gran Sala del TJUE de 22 de octubre de 2024: Asunto C-652/22 (Kolin Inşaat Turizm v. Državna komisija)"*. Fallo vinculante: *"Los operadores económicos de terceros países sin acuerdo internacional de compras con la UE no disfrutan de Trato Nacional ni legitimación procesal activa ante los tribunales europeos"*.
+* **Transiciones:** Cross Dissolve (14 frames) de entrada y salida hacia `EH-44`.
 
 #### Guión de Locución en Off (Aleksandr Globa):
-> *"Este blindaje se ha consolidado definitivamente con la histórica Sentencia Kolin del Tribunal de Justicia de la Unión Europea, en febrero de 2024: el Tribunal dictaminó que las empresas de países que no han firmado el GPA carecen por completo de derecho de recurso para impugnar su exclusión de una licitación comunitaria."*
+> *"Este blindaje se ha consolidado definitivamente con la histórica Sentencia Kolin del Tribunal de Justicia de la Unión Europea, de veintidós de octubre de dos mil veinticuatro: la Gran Sala dictaminó que las empresas de países que no han firmado el GPA carecen por completo de derecho de recurso para impugnar su exclusión de una licitación comunitaria."*
 
 ---
 
@@ -810,7 +836,7 @@ La presentación se distribuye de manera rigurosa y equitativa entre los tres in
 * **Tipo de Elemento:** B-roll dinámico HTML con mapa jurídico comparativo de estatus legal.
 * **Pistas DaVinci Activas:** V3 (B-roll HTML), A2 (Voz en off de Aleksandr), A3 (SFX de bifurcación de datos), A4 (BGM a -24 dBFS).
 * **Elementos Visuales:** Dos regímenes jurídicos diferenciados: Grupo Verde (*"Países Cubiertos por el GPA o Tratados Bilaterales: Principio de Trato Nacional, acceso no discriminatorio y tutela judicial efectiva garantizada"*); Grupo Ámbar/Rojo (*"Terceros Países sin Acuerdo: Acceso discrecional, exclusión sin derecho a indemnización ni recurso judicial"*).
-* **Transiciones:** Cross Dissolve (14 frames) de entrada y salida.
+* **Transiciones:** Cross Dissolve (14 frames) de entrada y salida hacia `EH-45`.
 
 #### Guión de Locución en Off (Aleksandr Globa):
 > *"Nace así un mapa legal binario: los socios amparados por el GPA gozan de plenas garantías jurídicas y trato nacional; mientras que los proveedores del resto del mundo quedan jurídicamente indefensos a merced de la discrecionalidad política de los gobiernos europeos."*
@@ -823,7 +849,7 @@ La presentación se distribuye de manera rigurosa y equitativa entre los tres in
 * **Tipo de Elemento:** B-roll dinámico HTML con dos medidores circulares de auditoría del gasto.
 * **Pistas DaVinci Activas:** V3 (B-roll HTML), A2 (Voz en off de Aleksandr), A3 (SFX 'warning-meter' sutil), A4 (BGM a -24 dBFS).
 * **Elementos Visuales:** Doble métrica de control público en la OCDE: Indicador 1 animado al `23%` (*"Países de la OCDE que Evalúan el Impacto Económico Real Ex-Post de sus Compras Públicas"*); Indicador 2 animado a solo el `10%` (*"Países que Evalúan el Impacto Ambiental o Social Real"*).
-* **Transiciones:** Cross Dissolve (14 frames) de entrada y salida.
+* **Transiciones:** Cross Dissolve (14 frames) de entrada y salida hacia `EH-46`.
 
 #### Guión de Locución en Off (Aleksandr Globa):
 > *"A pesar de este activismo regulatorio, la OCDE alerta de un gravísimo déficit de gobernanza: solo el veintitrés por ciento de los países miembros evalúa el impacto económico real de sus compras públicas una vez adjudicadas, y apenas el diez por ciento mide los resultados ambientales o sociales."*
@@ -836,7 +862,7 @@ La presentación se distribuye de manera rigurosa y equitativa entre los tres in
 * **Tipo de Elemento:** B-roll dinámico HTML con balance contable y señal de alerta fiscal.
 * **Pistas DaVinci Activas:** V3 (B-roll HTML), A2 (Voz en off de Aleksandr), A3 (SFX de cálculo contable y timbre), A4 (BGM a -24 dBFS).
 * **Elementos Visuales:** Tarjeta analítica de gobernanza basada en evidencia: *"Tres de cada cuatro administraciones públicas en la OCDE carecen de metodologías para cuantificar el sobrecoste derivado de exigir criterios de preferencia nacional o ambiental en sus licitaciones."*
-* **Transiciones:** Cross Dissolve (14 frames) de entrada y salida.
+* **Transiciones:** Cross Dissolve (14 frames) de entrada y salida hacia `EH-47`.
 
 #### Guión de Locución en Off (Aleksandr Globa):
 > *"En la práctica, los Estados están implementando políticas industriales multimillonarias a ciegas, sin auditar qué prima de sobrecoste está soportando el contribuyente ni medir si los objetivos estratégicos se han alcanzado con éxito."*
@@ -844,14 +870,14 @@ La presentación se distribuye de manera rigurosa y equitativa entre los tres in
 ---
 
 ### [EH-47] - ESCENA HTML 47: Digitalización e-Procurement: 98% de Adopción en la OCDE
-* **Posición en Timeline:**  (Duración: 14 segundos | Frames: 48.840 a 49.680).
-* **Timecode DaVinci (60 fps):** .
+* **Posición en Timeline:** `13:34 - 13:48` (Duración: 14 segundos | Frames: 48.840 a 49.680).
+* **Timecode DaVinci (60 fps):** `00:13:34:00 - 00:13:48:00`.
 * **Tipo de Elemento:** B-roll dinámico HTML con contador numérico gigante al 98% (39 de 40 países).
 * **Pistas DaVinci Activas:** V3 (B-roll HTML), A2 (Voz en off de Aleksandr), A3 (SFX 'digital success chime'), A4 (BGM a -24 dBFS).
 * **Elementos Visuales:** Contador central que asciende hasta el **98%** con etiqueta de datos: *"39 de 40 países miembros de la OCDE publican toda la información de compras en plataformas electrónicas únicas centralizadas"*.
 * **Animación en HTML:** Contador gigante animado con tipografía Archivo y barra de progreso al 98% sobre fondo blanco puro.
 * **Música y Audio:** Aleksandr presenta la digitalización como la palanca democratizadora para pymes y proveedores extranjeros.
-* **Transición de Salida:** Pausa limpia de 1 segundo sobre fondo blanco antes de la escena 48.
+* **Transiciones:** Cross Dissolve (14 frames) hacia `EH-48`.
 
 #### Guión de Locución en Off (Aleksandr Globa):
 > *"La digitalización es hoy el mayor antídoto contra la fragmentación: la encuesta oficial de la OCDE confirma que treinta y nueve de cuarenta países miembros —un rotundo noventa y ocho por ciento— publican obligatoriamente toda su información de compras en plataformas electrónicas únicas, democratizando el acceso para pymes y empresas transfronterizas."*
